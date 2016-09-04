@@ -1,4 +1,4 @@
-[Allseated](http://www.allseated.com/)offers exact floorplans to scale, guest lists, and seating arrangements.
+[Allseated](http://www.allseated.com/) offers exact floorplans to scale, guest lists, and seating arrangements.
 Event data updates hosted in the cloud, provide instant access and perfect coordination.
 
 As part of our floor-plan editor we created SVG library with ActionScript 3 like API
